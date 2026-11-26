@@ -1,0 +1,130 @@
+# Retail Sales Dashboard | Power BI
+
+Interactive 4-page Power BI dashboard for retail sales by product, trend and customer.
+
+## KPIs
+Revenue: 456K | Units: 3K | Customers: 1K | AOV: 456.00 | Categories: 3
+
+## Tools
+Power BI | DAX | Excel
+
+## Pages
+1. Executive Summary
+2. Product Analysis
+3. Trends
+4. Customer Analysis
+
+## Findings
+- Electronics ~157K top, Clothing ~154K, Beauty ~142K
+- Monthly revenue volatile, mid-week higher
+- Age 26-35 and 46-55 highest, 56-64 lowest
+- Gender split almost equal
+
+## Recommendations
+- INCREASE: Electronics, Clothing, age 26-35 and 46-55
+- OPTIMIZE: Low months / weekdays offers, bundle to increase AOV
+- REDUCE: Blind discounting on low sellers
+
+## Limitations
+- Small dataset, no profit / cost, no repeat customer or region data
+
+## Files
+- retails_sales_dashboard.pbix
+- dataset.csv
+
+
+# E-Commerce Customer & Sales Analytics
+
+End-to-end analysis of 1M e-commerce records using MySQL + Power BI. Finds high-revenue but low-margin products and recommends how to improve profitability.
+
+## Key KPIs
+- Revenue: 879.30M
+- Orders: 1,000,000
+- Avg Order Value: 879.30
+- Proxy Profit: 762.07M (Margin 86.7%)
+- Return Loss: 92.25M (10.5%)
+
+## Tools
+MySQL 8 | Power BI | DAX | Kaggle Dataset
+
+## What I Did
+1. Loaded CSV in MySQL, checked NULLs and ranges
+2. Created `v_ecommerce` view with calculated fields:
+   - Net_Revenue = Price * (1 - Discount/100)
+   - Proxy_Profit = Net_Revenue * (1 - Return_Rate/100) - Shipping_Cost
+3. Created `v_product_summary` - one row per Product_ID
+4. Flagged products as `High Rev - Low Margin` when Revenue >= Avg Revenue and Margin < Avg Margin
+5. Built 5-page Power BI dashboard
+
+## Dashboard Pages
+1. Executive Overview
+2. Product & Category
+3. Customer Demographics
+4. Profitability Deep-Dive
+5. Insights & Recommendations
+
+## Key Findings
+- Revenue is even across all 5 categories (~175M each)
+- 2,009 of 9,000 products (22%) are High Rev - Low Margin
+- Flagged products earn 11% more revenue but lower margin (86.19% vs 86.79%)
+- Drivers: Higher return rate (10.86% vs 10.39%) and higher shipping cost (25.28 vs 24.90)
+
+## Recommendations
+1. Reduce returns - audit quality and listing accuracy
+2. Fix shipping costs - review costly methods, add free-shipping threshold
+3. Control discounts - cap discounts on flagged products
+4. Monitor monthly - track flagged list, margin and return rate
+
+## Limitations
+- Profit is a proxy, no real product cost
+- No Customer ID or Date, so no repeat customer or time trend analysis
+- Each row treated as one order, return loss is an estimate
+- Product_ID not tied to single category/name
+
+## Files
+- sql/ecommerce_analysis.sql
+- powerbi/E-Commerce Customer & Sales Analytics.pbix
+
+
+# Marketing Campaign Performance Analysis
+
+MySQL + Power BI + Excel | Internship Project 4
+
+Analysis of 200,000 marketing campaigns (2021) across channels, campaign types, audiences and time, with an interactive Power BI dashboard and spend recommendations.
+
+## Dataset
+Kaggle Marketing Campaign Performance Dataset: 200,000 rows, 5 companies, 6 channels, 5 campaign types, 5 audiences, 5 locations. The raw file is not included.
+
+## Approach
+1. Loaded the CSV into MySQL and audited it (no duplicates, nulls or invalid rows).
+2. Cleaned it: removed $ and commas from cost, parsed dates, trimmed text.
+3. Derived Spend, Conversions (clicks x conversion rate) and Revenue (spend x ROI).
+4. Calculated CTR, CPC, CPA and ROAS from totals, not averaged row ratios.
+5. Built a 6-page Power BI dashboard with DAX measures.
+
+## Key Metrics
+| KPI | Value |
+|---|---|
+| Campaigns | 200K |
+| Spend | $2.50bn |
+| Clicks | 110M |
+| Avg conversion rate | 8% |
+| ROAS | 5.0 |
+| CPA | $283.98 |
+
+## Key Insights
+- Performance is almost identical across campaign types, channels and audiences (ROAS about 5.0).
+- Category differences are around 1%, so there is no clear winner.
+- Monthly and quarterly changes mostly reflect the number of days, not real trends.
+
+## Recommendations
+- **Increase:** nothing justified yet; test small budgets first.
+- **Reduce:** cost on the most expensive campaigns.
+- **Optimize:** cap cost per campaign; test creative and targeting.
+
+## Limitations
+Synthetic-looking data, one year only, revenue and conversions are derived.
+
+## Author
+Anshidha Femi E | [LinkedIn](https://linkedin.com/in/anshidha-femi-24b514428) | [GitHub](https://github.com/femianshidha-glitch)# conorise infotech data analytics internship projects
+
